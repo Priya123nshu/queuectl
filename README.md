@@ -6,6 +6,15 @@ Built with **Node.js** + **SQLite** for the Flam Backend Developer Internship As
 
 ---
 
+## 📹 Demo Video
+
+You can watch the working CLI demo here:  
+**[QueueCTL working CLI demo (Google Drive)](https://drive.google.com/file/d/1X0LE80TOqlHO7PnZJcmlxxtYEurbSVfa/view?usp=drive_link)**
+
+---
+
+---
+
 ## Table of Contents
 
 - [Features](#features)
